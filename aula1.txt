@@ -1,0 +1,7 @@
+Por que os tipos de variaveis tem um tamanho de bits especificos?
+
+É dada pela norma IEEE 754
+
+
+RFC
+Request for comments - norma popular para padronizar as coisas.
